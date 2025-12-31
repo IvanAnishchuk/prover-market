@@ -15,7 +15,7 @@
     "@tanstack/vue-query": "^5.51.1",
     "@vue/devtools-api": "^6.6.3",
     "@wagmi/vue": "^0.0.26",
-    "nuxt": "^3.12.3",
+    "nuxt": "^3.19.0",
     "viem": "2.x",
     "vue": "latest",
     "nuxt-svgo": "^4.0.0"
